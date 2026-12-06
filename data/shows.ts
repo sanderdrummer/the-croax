@@ -1,6 +1,12 @@
 import type { Show } from "@/types/show";
 export const shows: readonly Show[] = [
 	{
+		date: "02.07.2027",
+		venue: "One Louder Festival",
+		location: "Gut Blockshagen bei Kiel",
+		bands: ["BSK, Kombynat Robotron, Big Banders, Dosenstolz,  Gute Katze Böse Katze, uvm"],
+	},
+	{
 		date: "15.01.2027",
 		venue: "Villa Wedel",
 		location: "Hamburg",
